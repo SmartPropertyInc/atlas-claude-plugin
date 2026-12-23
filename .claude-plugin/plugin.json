@@ -1,0 +1,21 @@
+{
+  "name": "smartproperty-atlas",
+  "displayName": "SmartProperty Atlas",
+  "version": "1.0.0",
+  "description": "Reserve study analysis for HOAs and condominiums from your SmartProperty data. Reads properties, components, funding plans and projects; runs Monte Carlo funding simulations; drafts board reports. With your approval it can also create, update and delete reserve studies, components and maintenance tasks in SmartProperty, and file Executive Summary PDFs to a property's files.",
+  "author": {
+    "name": "SmartProperty",
+    "url": "https://www.smartproperty.com"
+  },
+  "homepage": "https://www.smartproperty.com/atlas/claude",
+  "repository": "https://github.com/SmartPropertyInc/atlas-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hoa",
+    "reserve-study",
+    "property-management",
+    "condominium",
+    "capital-planning"
+  ],
+  "privacyPolicyUrl": "https://www.smartproperty.com/privacy"
+}
